@@ -2,7 +2,6 @@
 __pycache__/
 *.py[cod]
 *.pyo
-.pytest_cache/
 .ruff_cache/
 .mypy_cache/
 .coverage
@@ -25,7 +24,6 @@ desktop.ini
 
 # Local test artifacts (partial encodes must never be committed)
 tmp_test/
-tests/_artifacts/
 *.compressing.*
 *.orig.bak
 

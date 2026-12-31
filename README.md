@@ -139,7 +139,6 @@ pyinstaller build.spec --noconfirm
 pip install -r requirements-dev.txt
 ruff check .        # lint
 black --check .     # format
-pytest -q           # 244 tests; real-encode tests skip if ffmpeg is missing
 ```
 
 Layout:
@@ -161,7 +160,6 @@ core/                no Qt: models, probe, estimator, encoder, planner, verify..
   applog.py          rotating file log + GUI ring buffer
 ui/                  PySide6 widgets only
 tools/check_env.py   ffmpeg capability report (also runs standalone)
-tests/               unit + integration + headless GUI tests
 ```
 
 `core` has no Qt imports, so everything except the widgets is testable headless.
