@@ -33,3 +33,6 @@ tmp_test/
 *.log
 .vscode/
 .idea/
+
+# Built programs
+*.exe
