@@ -1,13 +1,37 @@
-.git
-.venv
-venv
-__pycache__
-*.pyc
-.pytest_cache
-node_modules
-dist
-build
-.next
-.cache
+# Byte-compiled / caches
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Build output
+build/
+dist/
+*.egg-info/
+
+# OS noise
 .DS_Store
 Thumbs.db
+desktop.ini
+
+# Local test artifacts (partial encodes must never be committed)
+tmp_test/
+tests/_artifacts/
+*.compressing.*
+*.orig.bak
+
+# Secrets, logs and editors
+.env
+.env.*
+*.log
+.vscode/
+.idea/
