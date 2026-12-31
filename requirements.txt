@@ -1,0 +1,2 @@
+# Runtime dependency. FFmpeg itself is NOT a Python package -- see README.
+PySide6>=6.5,<7
